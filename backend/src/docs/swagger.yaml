@@ -1,0 +1,23 @@
+openapi: 3.0.0
+info:
+  title: Insta API
+  version: 1.0.0
+paths:
+  /health:
+    get:
+      summary: Healthcheck
+      responses:
+        '200':
+          description: OK
+  /api/auth/login:
+    post:
+      summary: Login user
+      responses:
+        '200':
+          description: JWT token
+  /api/ads/campaigns:
+    post:
+      summary: Create ad campaign
+      responses:
+        '201':
+          description: Campaign created
